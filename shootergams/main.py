@@ -1,8 +1,15 @@
-import pygame
+from pdb import run
 
-width, height = 1280, 720
+import  pygame
+
+w,h = 1280,720
 pygame.init()
-screen = pygame.display.set_mode((width,height))
+screen = pygame.display.set_mode((w,h))
+running = True
 
-while True:
-    pass
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+pygame.quit()
+        
